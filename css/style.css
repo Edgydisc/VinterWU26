@@ -16,17 +16,37 @@
 header {
 	background: black;
 	grid-area: hd;
+	color: rgba(255, 195, 45, 1);
+	font-size: 40px;
+	text-align: center;
+
 }
 
+
 nav {
-	background: purple;
+	background: gray;
 	grid-area: nv;
+	margin: px;
+	display: flex;
+	flex-direction: row;
+
+}
+
+nav a {
+	margin: 10px;
+	flex: 1;
+	justify-content: center;
+	align-content: center;
+	text-decoration: none;
+	display: flex;
+	font-size: 35px;
+	
 }
 aside {
 	background: indigo;
 	grid-area: as;
 }
-footer {
+footer {	
 	background: darkblue;
 	grid-area: ft;
 }
@@ -50,5 +70,12 @@ footer {
 }
 
 #menu {
-	
+
 }
+
+.rubik-wet-paint-regular {
+  font-family: "Rubik Wet Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
