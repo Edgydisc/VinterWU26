@@ -4,6 +4,8 @@
 	display: grid;
 	grid-template-columns: 1fr 4fr;
 	grid-template-rows: 2fr 1fr 4fr 4fr 5fr 2fr;
+	margin: 	none	;
+	padding: 	none;
 	grid-template-areas:
 	'hd hd'
 	'nv nv'
@@ -11,24 +13,32 @@
 	'as s2'
 	'as s3'
 	'ft ft';
+	background-color:rgba(255, 195, 45, 1) ;
 }
 
 header {
-	background: black;
+
+	background-image: url("../img/burg.jpg");
 	grid-area: hd;
 	color: rgba(255, 195, 45, 1);
 	font-size: 40px;
 	text-align: center;
+	background-repeat: no-repeat;
+  background-size: cover	;
+  background-color: black;
+
+
 
 }
 
 
 nav {
-	background: gray;
+	background: #D19600;
 	grid-area: nv;
 	margin: px;
 	display: flex;
 	flex-direction: row;
+	border-radius: 0 0 0 30px;
 
 }
 
@@ -40,42 +50,59 @@ nav a {
 	text-decoration: none;
 	display: flex;
 	font-size: 35px;
-	
+	border-style: 	solid;
+	background-color: #6B81FF;
+	border-radius: 15px;
+
+  padding: 14px 25px;
+  text-align: center;
+
+  display: inline-block;	
 }
 aside {
-	background: indigo;
+	background: rgba(255, 195, 45, 1);
 	grid-area: as;
 }
 footer {	
-	background: darkblue;
+	background: #FFB700;
 	grid-area: ft;
 }
 
 #section1 {
-	background: pink;
+	background: #6B81FF;
 	grid-area: s1;
 
 }
 
 #section2 {
-	background: hotpink;
+	background: #6B81FF;
 	grid-area: s2;
 
 }
 
 #section3 {
-	background: deeppink;
+	background: #6B81FF;
 	grid-area: s3;
 
 }
 
-#menu {
 
-}
 
 .rubik-wet-paint-regular {
   font-family: "Rubik Wet Paint", system-ui;
   font-weight: 400;
   font-style: normal;
 }
+
+body {
+	margin: 	0;
+	padding: 	0;
+}
+
+.meny {
+	border-style: double;
+	border-radius: 30px 0 0 30px;
+	border-width: 10px;
+}
+
 
